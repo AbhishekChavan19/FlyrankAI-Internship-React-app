@@ -6,6 +6,22 @@ This project is a Vite + React + TypeScript movie application built with functio
 
 The following prompts were used during the development of this project:
 
+## AI Assistance Throughout the Implementation
+
+AI helped accelerate the development of this app by scaffolding the Vite + React + TypeScript project, generating the initial component structure, and guiding the implementation of authentication, routing, favourites persistence, and styling. It was especially useful for creating the MVVM-style file structure, wiring Firebase services, suggesting the app flow for auth and protected routes, and turning the project from a basic starter into a working movie app. Throughout the process, AI also assisted with repetitive tasks such as writing boilerplate code, creating reusable components, and organizing the project into services, pages, and types.
+
+## Manual Improvements, Corrections, and Refactoring
+
+After reviewing the AI-generated code, several improvements were made manually to strengthen the app:
+
+- Removed the default Vite starter content and replaced it with a minimal app shell in [src/App.tsx](src/App.tsx).
+- Refined the shared header to include real navigation, search UI, and later a logout action in [src/Header.tsx](src/Header.tsx).
+- Corrected and improved the Firebase integration so favourites are stored per signed-in user under the correct Realtime Database path in [src/services/firebaseService.ts](src/services/firebaseService.ts).
+- Added stronger app logic around authentication flow, including route protection and redirects for unauthenticated and authenticated users in [src/App.tsx](src/App.tsx).
+- Organized shared types into [src/types/auth.ts](src/types/auth.ts) and [src/types/movie.ts](src/types/movie.ts) to keep the project structure cleaner.
+- Added environment configuration and protected it with [.env](.env) and [.gitignore](.gitignore) so secrets were not exposed.
+- Reviewed and improved the generated UI and styling to make the auth form, movie cards, and header feel more polished and consistent.
+
 ### Initial app setup
 - Initialize a new React application using Vite, React, and TypeScript.
 - Use functional components only.
