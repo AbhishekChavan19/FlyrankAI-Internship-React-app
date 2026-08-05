@@ -1,0 +1,46 @@
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.75rem;
+  border-radius: 0.9rem;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12);
+  border: 1px solid #e5e7eb;
+  list-style: none;
+  width: 180px;
+  min-height: 320px;
+}
+
+.movie-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 0.7rem;
+  display: block;
+}
+
+.movie-card h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #111827;
+  line-height: 1.3;
+}
+
+.movie-card p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.movie-card button {
+  margin-top: auto;
+  border: none;
+  border-radius: 999px;
+  padding: 0.55rem 0.8rem;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
